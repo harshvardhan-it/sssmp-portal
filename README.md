@@ -125,7 +125,10 @@ cd ../backend && npm run build
 - **3-Step Wizard**:
   - **Step 1: व्यक्तिगत विवरण (Personal Info)**: Full Name, Father's/Husband's Name, DOB, Gender, 10-digit Mobile, Email, Address.
   - **Step 2: पदस्थापना विवरण (Posting & Institution)**: District & dependent Block dropdown (configurable MP dataset), School Name, Designation, Employee Code.
-  - **Step 3: सदस्यता व सुरक्षा (Subscription & Account)**: The registration UI presents the monthly **₹10** and yearly **₹120** plans; password creation, confirmation, review summary, and statutory terms checkbox.
+- **Step 3: सदस्यता व सुरक्षा (Subscription & Account)**: Exactly **TWO** plans:
+    - **पदाधिकारी सदस्य (Office Bearer)**: ₹1000 (Office Bearer Cadre)
+    - **वार्षिक सदस्यता (Yearly Subscription)**: ₹120 (12 months)
+    - Password creation, confirmation, review summary, and statutory terms checkbox.
 - The backend implements its own plan constants, membership lifecycle, and payment state machine; see [backend/README.md](backend/README.md) for the authoritative server-side behavior.
 - **Success Screen & Digital ID**: Generates a demo registration number (`SSSMP2025XXXX`) and an authentic, printable **Digital Membership ID Card (E-CARD)**.
 
